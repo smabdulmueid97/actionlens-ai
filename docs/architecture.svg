@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="880" height="220" fill="#fafaf9"/>
+  <text x="20" y="28" font-size="15" font-weight="bold" fill="#1c1917">ActionLens AI — how a transcript becomes minutes</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="20" y="60" width="130" height="56" rx="8" fill="#1c1917"/>
+    <text x="85" y="83" fill="#fafaf9">Transcript</text>
+    <text x="85" y="102" fill="#a8a29e" font-size="11">paste or sample</text>
+    <rect x="180" y="60" width="130" height="56" rx="8" fill="#ffffff" stroke="#d6d3d1"/>
+    <text x="245" y="83" fill="#1c1917">Parser</text>
+    <text x="245" y="102" fill="#78716c" font-size="11">speakers + lines</text>
+    <rect x="340" y="60" width="130" height="56" rx="8" fill="#ffffff" stroke="#d6d3d1"/>
+    <text x="405" y="83" fill="#1c1917">Classifier</text>
+    <text x="405" y="102" fill="#78716c" font-size="11">TF-IDF + LogReg</text>
+    <rect x="500" y="60" width="130" height="56" rx="8" fill="#ffffff" stroke="#d6d3d1"/>
+    <text x="565" y="83" fill="#1c1917">Extractor</text>
+    <text x="565" y="102" fill="#78716c" font-size="11">owner + deadline</text>
+    <rect x="660" y="60" width="200" height="56" rx="8" fill="#065f46"/>
+    <text x="760" y="83" fill="#ffffff">Decisions · actions</text>
+    <text x="760" y="102" fill="#a7f3d0" font-size="11">questions · summary</text>
+  </g>
+  <g stroke="#78716c" stroke-width="2" fill="none">
+    <line x1="150" y1="88" x2="180" y2="88"/>
+    <line x1="310" y1="88" x2="340" y2="88"/>
+    <line x1="470" y1="88" x2="500" y2="88"/>
+    <line x1="630" y1="88" x2="660" y2="88"/>
+  </g>
+  <text x="20" y="160" font-size="13" fill="#57534e">Optional PyTorch MLP runs over the same TF-IDF vectors and returns the same four labels.</text>
+  <text x="20" y="184" font-size="13" fill="#57534e">Nothing is stored and no transcript leaves the machine the API runs on.</text>
+</svg>
