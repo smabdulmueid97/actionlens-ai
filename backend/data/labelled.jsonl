@@ -1,0 +1,160 @@
+{"class": "decision", "text": "We will ship the new checkout flow on Tuesday and hold the homepage redesign until next sprint."}
+{"class": "decision", "text": "The team agreed to move the database to Postgres 16 before the end of the month."}
+{"class": "decision", "text": "We decided to drop support for Internet Explorer 11 in the next release."}
+{"class": "decision", "text": "It was agreed that all deploys will go through the staging environment first, no exceptions."}
+{"class": "decision", "text": "We chose Stripe over the in-house billing system for the first version."}
+{"class": "decision", "text": "The launch date stays as 15 March, even though the mobile app will ship a week later."}
+{"class": "decision", "text": "We will keep the free tier at 100 requests a day and revisit the limit after three months."}
+{"class": "decision", "text": "The group decided to hire two contractors for the migration instead of delaying the release."}
+{"class": "decision", "text": "We settled on a 30 minute standup twice a week rather than a daily one."}
+{"class": "decision", "text": "It was decided that the API will return JSON only and the XML output will be removed."}
+{"class": "decision", "text": "We agreed to freeze new features on Friday so the release candidate can be tested properly."}
+{"class": "decision", "text": "The pricing page will show monthly prices first, with annual billing as the second option."}
+{"class": "decision", "text": "We will run the pilot with 50 customers in the UK before rolling out to the rest of Europe."}
+{"class": "decision", "text": "The team voted to adopt TypeScript for the new dashboard and leave the old pages as they are."}
+{"class": "decision", "text": "We decided to pause the referral programme until the fraud checks are in place."}
+{"class": "decision", "text": "It was agreed that support tickets marked urgent get a first reply within one hour."}
+{"class": "decision", "text": "We will use the EU data centre for all customer data from German accounts."}
+{"class": "decision", "text": "The roadmap review will move to the first Monday of each month from January."}
+{"class": "decision", "text": "We chose the managed Redis service because the team has no time to run its own cluster."}
+{"class": "decision", "text": "It was decided to write the migration guide before the old endpoints are switched off."}
+{"class": "decision", "text": "We agreed to cap the beta at 200 users so support can keep up with feedback."}
+{"class": "decision", "text": "The design team will own the empty states and the backend team will own the error messages."}
+{"class": "decision", "text": "We will bill annually by default and show the monthly equivalent in small print."}
+{"class": "decision", "text": "The incident review will be blameless and the notes will be shared with the whole company."}
+{"class": "decision", "text": "We decided to keep the monolith for now and split out the billing service only."}
+{"class": "decision", "text": "It was agreed that every pull request needs two approvals before it can merge."}
+{"class": "decision", "text": "We will announce the price change by email on Monday and in the app on Wednesday."}
+{"class": "decision", "text": "The team chose GitHub Actions for CI after the Jenkins server went down twice in a week."}
+{"class": "decision", "text": "We decided that the onboarding flow will ask for the company size on step two, not step one."}
+{"class": "decision", "text": "It was agreed to archive the old wiki pages once the new docs site is live."}
+{"class": "decision", "text": "We will measure success by weekly active teams, not by total signups."}
+{"class": "decision", "text": "The group decided to run user interviews every fortnight with five customers each time."}
+{"class": "decision", "text": "We chose the 9am slot for the all-hands because the Sydney team can still join."}
+{"class": "decision", "text": "It was decided that the mobile app will support offline mode in version 2.3."}
+{"class": "decision", "text": "We agreed to retire the legacy reporting tool at the end of the quarter."}
+{"class": "decision", "text": "The team settled on a four week sprint cycle for the platform work."}
+{"class": "decision", "text": "We will store audit logs for 13 months to match the compliance requirement."}
+{"class": "decision", "text": "It was agreed that the demo data will be reset every Sunday night."}
+{"class": "decision", "text": "We decided to offer the training session in two time zones so nobody has to join at midnight."}
+{"class": "decision", "text": "The launch checklist was approved and the go-live is set for Thursday at 10am."}
+{"class": "action", "text": "Sara, can you send the updated contract to the client by Friday morning?"}
+{"class": "action", "text": "I will rewrite the onboarding emails before our next meeting on Monday."}
+{"class": "action", "text": "Please review the pull request for the payment fix today so we can deploy tonight."}
+{"class": "action", "text": "James will book the venue for the workshop and confirm the numbers by Wednesday."}
+{"class": "action", "text": "Can someone check why the nightly backup failed and report back tomorrow?"}
+{"class": "action", "text": "I need you to update the runbook with the new rollback steps before Friday."}
+{"class": "action", "text": "Mei will draft the release notes and share them in the channel by Thursday."}
+{"class": "action", "text": "Please send me the Q3 numbers by end of day so I can finish the board slides."}
+{"class": "action", "text": "Tom, could you chase the vendor about the delayed invoice this week?"}
+{"class": "action", "text": "I will set up the staging environment for the new service by tomorrow afternoon."}
+{"class": "action", "text": "Can you add the missing translations for the settings page before the release?"}
+{"class": "action", "text": "Priya will run the load test on Friday and post the results in the team channel."}
+{"class": "action", "text": "Please file a ticket for the search bug and link it in the sprint board."}
+{"class": "action", "text": "I will call the customer about the refund and update the ticket afterwards."}
+{"class": "action", "text": "Could you prepare a one page summary of the pilot results for the steering group?"}
+{"class": "action", "text": "Aisha will onboard the two new starters on Monday and get their laptops ready."}
+{"class": "action", "text": "Please merge the hotfix branch once the tests pass and tag the release."}
+{"class": "action", "text": "I will check the analytics for the new landing page and share the numbers next week."}
+{"class": "action", "text": "Can you reset the demo account password and send the new one to the sales team?"}
+{"class": "action", "text": "Liam will talk to legal about the data clause and report back by next Tuesday."}
+{"class": "action", "text": "Please update the status page with the maintenance window for Saturday night."}
+{"class": "action", "text": "I will draft the job description for the support role and send it to HR tomorrow."}
+{"class": "action", "text": "Could someone take notes for the rest of this meeting and share them afterwards?"}
+{"class": "action", "text": "Nadia will confirm the travel bookings for the conference by the end of the week."}
+{"class": "action", "text": "Please test the new signup flow on iOS and Android and log any issues you find."}
+{"class": "action", "text": "I will send the invoice to the client today and follow up on Thursday if unpaid."}
+{"class": "action", "text": "Can you remove the old feature flags from the codebase before the next release?"}
+{"class": "action", "text": "Omar will prepare the demo script for the customer call on Thursday morning."}
+{"class": "action", "text": "Please back up the project files to the shared drive before you leave today."}
+{"class": "action", "text": "I will review the security scan results and fix the two high severity items by Monday."}
+{"class": "action", "text": "Could you book a room for the planning session next week and send the invite?"}
+{"class": "action", "text": "Zara will update the pricing calculator with the new rates by Friday."}
+{"class": "action", "text": "Please double check the tax figures in the report before it goes to finance."}
+{"class": "action", "text": "I will write up the incident timeline and circulate it to the team tomorrow."}
+{"class": "action", "text": "Can you organise the user testing sessions for next month and confirm the dates?"}
+{"class": "action", "text": "Ben will speak to the designer about the new icons and bring options to Friday's review."}
+{"class": "action", "text": "Please archive the completed tickets and close the sprint board by end of day."}
+{"class": "action", "text": "I will compile the list of outstanding bugs and prioritise them with the product owner."}
+{"class": "action", "text": "Could you send the meeting recording to the people who could not attend?"}
+{"class": "action", "text": "Hana will check the accessibility of the new pages against the checklist by Wednesday."}
+{"class": "question", "text": "How long will the migration take if we move the whole database in one go?"}
+{"class": "question", "text": "Do we know whether the client has approved the new designs yet?"}
+{"class": "question", "text": "What happens if the payment provider goes down during the launch?"}
+{"class": "question", "text": "Can anyone explain why the error rate spiked on Tuesday night?"}
+{"class": "question", "text": "When does the current contract with the vendor actually expire?"}
+{"class": "question", "text": "Who owns the decision on the pricing change, product or sales?"}
+{"class": "question", "text": "Is there a reason we cannot ship the mobile fix this week?"}
+{"class": "question", "text": "How many customers are affected by the outage in the EU region?"}
+{"class": "question", "text": "What did the support team say about the refund complaints?"}
+{"class": "question", "text": "Should we include the beta users in the survey or only paying customers?"}
+{"class": "question", "text": "Where is the latest version of the security policy stored?"}
+{"class": "question", "text": "Do we have budget left for another contractor this quarter?"}
+{"class": "question", "text": "Why did the deploy fail on staging but pass on the developer machines?"}
+{"class": "question", "text": "What is the plan if the keynote speaker cancels at the last minute?"}
+{"class": "question", "text": "Can we extend the trial period for the enterprise customers?"}
+{"class": "question", "text": "Who is going to present the results to the board next month?"}
+{"class": "question", "text": "How do we measure whether the new onboarding actually works?"}
+{"class": "question", "text": "Is the data in the demo environment real customer data or fake?"}
+{"class": "question", "text": "What time does the maintenance window start on Saturday?"}
+{"class": "question", "text": "Did anyone test the new flow on a slow connection?"}
+{"class": "question", "text": "Why are we keeping two separate tools for the same job?"}
+{"class": "question", "text": "When will the legal review of the new terms be finished?"}
+{"class": "question", "text": "How much will the new infrastructure cost per month at our current volume?"}
+{"class": "question", "text": "Can the mobile app work offline or does it need a connection at all times?"}
+{"class": "question", "text": "What feedback did the pilot users give about the new dashboard?"}
+{"class": "question", "text": "Who should I talk to about getting access to the production logs?"}
+{"class": "question", "text": "Is there a backup plan if the conference venue falls through?"}
+{"class": "question", "text": "How often does the data sync run between the two systems?"}
+{"class": "question", "text": "What is the deadline for the grant application this year?"}
+{"class": "question", "text": "Do we need approval from compliance before we collect that data?"}
+{"class": "question", "text": "Which team is responsible for the search service now?"}
+{"class": "question", "text": "Why did the customer churn rate rise last month?"}
+{"class": "question", "text": "Can we reuse the old test suite or do we need to write new tests?"}
+{"class": "question", "text": "What happens to the free tier users when the limits change?"}
+{"class": "question", "text": "Who reviewed the pull request for the auth changes?"}
+{"class": "question", "text": "How do we handle refunds for annual plans that cancel early?"}
+{"class": "question", "text": "Is the new hire starting on Monday or the week after?"}
+{"class": "question", "text": "What is the current status of the accessibility audit?"}
+{"class": "question", "text": "Did the marketing team sign off on the launch email?"}
+{"class": "question", "text": "How will we tell customers about the scheduled downtime?"}
+{"class": "info", "text": "The checkout page loaded in 1.2 seconds on average last week, down from 2.4 seconds in October."}
+{"class": "info", "text": "We had 340 new signups yesterday, which is the highest single day this quarter."}
+{"class": "info", "text": "The new office in Berlin opens in February and will hold 40 people to start with."}
+{"class": "info", "text": "Our uptime for November was 99.95 percent, with one 22 minute outage on the 14th."}
+{"class": "info", "text": "The support queue is back to normal now, with 12 open tickets and none older than two days."}
+{"class": "info", "text": "The app now works on iOS 17 and Android 14, and the team tested both this week."}
+{"class": "info", "text": "We hired three engineers in November, so the team is now 24 people."}
+{"class": "info", "text": "The blog post about the migration got 4,200 reads in its first week."}
+{"class": "info", "text": "Customer satisfaction is at 4.6 out of 5 this month, up from 4.3 last month."}
+{"class": "info", "text": "The database is 68 percent full, so we have about six months before we need more storage."}
+{"class": "info", "text": "The conference talk was accepted and the slides are due two weeks before the event."}
+{"class": "info", "text": "The new pricing page went live on Monday and conversions are up 8 percent so far."}
+{"class": "info", "text": "We processed 12,000 orders last week, which is 15 percent more than the week before."}
+{"class": "info", "text": "The security audit found no critical issues, just three medium items to fix."}
+{"class": "info", "text": "The mobile app has a 4.7 star rating with 1,800 reviews on the app store."}
+{"class": "info", "text": "The trial conversion rate is 22 percent, which is above the 18 percent target."}
+{"class": "info", "text": "The new starter induction takes two days and covers the codebase, the on-call rota and security."}
+{"class": "info", "text": "Our largest customer renewed for another year at the same price."}
+{"class": "info", "text": "The API handled 2.1 million requests yesterday without any errors."}
+{"class": "info", "text": "The team in Sydney is now 6 people after the two hires in October."}
+{"class": "info", "text": "The email campaign reached 18,000 people and 3,100 opened it."}
+{"class": "info", "text": "The warehouse move is complete and deliveries are running on schedule again."}
+{"class": "info", "text": "The design system now has 42 components and the docs cover all of them."}
+{"class": "info", "text": "We have 1,400 paying customers and 9,200 on the free tier."}
+{"class": "info", "text": "The server costs dropped by 12 percent after we moved the images to the CDN."}
+{"class": "info", "text": "The feedback survey got 214 responses, with the search feature the most requested."}
+{"class": "info", "text": "The new help centre went live last week with 96 articles."}
+{"class": "info", "text": "The office internet was upgraded to a gigabit line on Tuesday."}
+{"class": "info", "text": "The quarterly review is scheduled for the third week of January."}
+{"class": "info", "text": "The beta programme has 180 testers and 60 of them use the app daily."}
+{"class": "info", "text": "The payment provider changed its fees in November, so margins are slightly lower."}
+{"class": "info", "text": "The app supports five languages now, with French added last month."}
+{"class": "info", "text": "The roadmap for next quarter was shared with the team on Friday."}
+{"class": "info", "text": "The incident last week was caused by a bad config change, not a code bug."}
+{"class": "info", "text": "The new intern starts on Monday and will work with the data team."}
+{"class": "info", "text": "The marketing site gets about 9,000 visits a week, mostly from search."}
+{"class": "info", "text": "The team finished the migration of the billing service last Thursday."}
+{"class": "info", "text": "The customer workshop in Leeds had 24 attendees and good feedback."}
+{"class": "info", "text": "The documentation site was rebuilt and now loads in under a second."}
+{"class": "info", "text": "The hiring freeze was lifted in October and four roles are open now."}
