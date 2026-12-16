@@ -11,8 +11,13 @@ from pathlib import Path
 
 import joblib
 import numpy as np
-import torch
-import torch.nn as nn
+
+try:
+    import torch
+    import torch.nn as nn
+except ImportError:  # torch is optional, sklearn handles every request
+    torch = None
+    nn = None
 
 from . import model as sk_model
 
@@ -22,18 +27,23 @@ EPOCHS = 300
 LR = 0.01
 
 
-class MLP(nn.Module):
-    def __init__(self, in_dim: int, n_classes: int, hidden: int = HIDDEN):
-        super().__init__()
-        self.net = nn.Sequential(
-            nn.Linear(in_dim, hidden),
-            nn.ReLU(),
-            nn.Dropout(0.2),
-            nn.Linear(hidden, n_classes),
-        )
+if nn is not None:
 
-    def forward(self, x: torch.Tensor) -> torch.Tensor:
-        return self.net(x)
+    class MLP(nn.Module):
+        def __init__(self, in_dim: int, n_classes: int, hidden: int = HIDDEN):
+            super().__init__()
+            self.net = nn.Sequential(
+                nn.Linear(in_dim, hidden),
+                nn.ReLU(),
+                nn.Dropout(0.2),
+                nn.Linear(hidden, n_classes),
+            )
+
+        def forward(self, x):
+            return self.net(x)
+
+else:
+    MLP = None
 
 
 def _vectorise(texts: list[str]) -> tuple[np.ndarray, list[str]]:
@@ -44,6 +54,10 @@ def _vectorise(texts: list[str]) -> tuple[np.ndarray, list[str]]:
 
 
 def train_torch(save: bool = True) -> dict:
+    if torch is None:
+        raise RuntimeError(
+            "torch is not installed, install backend/requirements-torch.txt first"
+        )
     texts, labels = sk_model.load_labelled()
     X, classes = _vectorise(texts)
     y = np.array([classes.index(lbl) for lbl in labels], dtype=np.int64)
@@ -71,8 +85,8 @@ def train_torch(save: bool = True) -> dict:
     return {"train_accuracy": round(acc, 4), "epochs": EPOCHS, "classes": classes}
 
 
-def load_torch() -> tuple[MLP, list[str]] | None:
-    if not TORCH_PATH.exists():
+def load_torch():
+    if torch is None or not TORCH_PATH.exists():
         return None
     try:
         blob = torch.load(TORCH_PATH, map_location="cpu", weights_only=True)
