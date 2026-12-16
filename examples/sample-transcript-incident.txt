@@ -1,0 +1,24 @@
+Alex: Incident review for the checkout outage on Tuesday. The incident last week was caused by a bad config change, not a code bug.
+Nadia: The API handled 2.1 million requests yesterday without any errors, so the service itself is healthy now.
+Omar: What did the support team say about the refund complaints?
+Nadia: Support logged 41 refund requests during the outage and 30 are already processed.
+Alex: We decided that every config change will go through a second reviewer from now on.
+Hana: Can anyone explain why the error rate spiked on Tuesday night?
+Omar: The new rate limit was set to 100 requests a minute instead of 10,000, so legitimate checkouts were rejected.
+Alex: I will write up the incident timeline and circulate it to the team tomorrow.
+Nadia: Nadia will confirm the travel bookings for the conference by the end of the week, that is separate, sorry.
+Hana: How many customers are affected by the outage in the EU region?
+Omar: 1,240 customers in the EU region saw the error page, and 860 of them completed their order later.
+Alex: The team decided to keep the monolith for now and split out the billing service only.
+Nadia: Please update the status page with the maintenance window for Saturday night.
+Omar: I will review the security scan results and fix the two high severity items by Monday.
+Hana: Hana will check the accessibility of the new pages against the checklist by Wednesday.
+Alex: When does the current contract with the vendor actually expire?
+Nadia: The vendor contract runs until March, so we have time to renegotiate the support terms.
+Omar: Could you prepare a one page summary of the pilot results for the steering group?
+Alex: Yes, I will send the one page summary by Friday. The incident review will be blameless and the notes will be shared with the whole company.
+Hana: Do we need approval from compliance before we collect that data?
+Omar: Compliance already approved the error logs, but not the full request bodies, so we will stick to the logs.
+Alex: We agreed to cap the beta at 200 users so support can keep up with feedback.
+Nadia: The database is 68 percent full, so we have about six months before we need more storage.
+Alex: Good. Next review is in two weeks, and the action items are due before then.

@@ -1,0 +1,81 @@
+=== sample-transcript-sprint.txt — sklearn backend, meeting date 2026-12-09 ===
+
+Meeting date: 2026-12-09  |  backend: sklearn (TF-IDF + Logistic Regression)
+Utterances: 30  |  speakers: Sara, James, Mei, Priya, Tom
+Decisions: 6  |  actions: 11 (11 with owner, 9 with deadline)  |  questions: 5  |  info: 8
+
+Decisions:
+  - [Sara] We will ship the new checkout flow on Tuesday and hold the homepage redesign until next sprint. (0.67)
+  - [Sara] We decided to move the database to Postgres 16 before the end of the month, so let's plan the dual-write. (0.72)
+  - [Sara] We agreed to freeze new features on Friday so the release candidate can be tested properly. (0.71)
+  - [Sara] We chose Stripe over the in-house billing system for the first version. (0.72)
+  - [James] The team chose GitHub Actions for CI after the Jenkins server went down twice in a week. (0.66)
+  - [Sara] Anything else? No? Then we are done, and the notes will be shared after the meeting. (0.56)
+
+Action items:
+  - Sara | no deadline | Morning everyone. Sprint planning for the checkout work, and we have 90 minutes. (0.28)
+  - Sara | 2026-12-11 | Sara, can you send the updated contract to the client by Friday morning? (0.81)
+  - Mei | 2026-12-14 | I will rewrite the onboarding emails before our next meeting on Monday. (0.67)
+  - James | 2026-12-09 | Please review the pull request for the payment fix today so we can deploy tonight. (0.66)
+  - Tom | 2026-12-10 | Can someone check why the nightly backup failed and report back tomorrow? (0.73)
+  - Priya | 2026-12-11 | I will run the load test on Friday and post the results in the team channel. (0.63)
+  - James | 2026-12-09 | James will book the venue for the workshop and confirm the numbers by Wednesday. (0.77)
+  - Mei | 2026-12-10 | Mei will draft the release notes and share them in the channel by Thursday. (0.77)
+  - James | 2026-12-10 | I will set up the staging environment for the new service by tomorrow afternoon. (0.72)
+  - Mei | no deadline | Can you add the missing translations for the settings page before the release? (0.76)
+  - Tom | 2026-12-14 | I will check the analytics for the new landing page and share the numbers next week. (0.79)
+
+Open questions:
+  - [James] How long will the migration take if we move the whole database in one go? (0.67)
+  - [Priya] About six hours of downtime if we do it in one go, or zero downtime if we run the dual-write for two weeks. (0.52)
+  - [Tom] Do we know whether the client has approved the new designs yet? (0.73)
+  - [Tom] What happens if the payment provider goes down during the launch? (0.73)
+  - [Priya] Is there a reason we cannot ship the mobile fix this week? (0.68)
+
+Summary:
+  - [Sara] We will ship the new checkout flow on Tuesday and hold the homepage redesign until next sprint.
+  - [Sara] We decided to move the database to Postgres 16 before the end of the month, so let's plan the dual-write.
+  - [Sara] We agreed to freeze new features on Friday so the release candidate can be tested properly.
+  - [Priya] I will run the load test on Friday and post the results in the team channel.
+  - [James] The team chose GitHub Actions for CI after the Jenkins server went down twice in a week.
+
+=== sample-transcript-sprint.txt — torch backend ===
+
+Meeting date: 2026-12-09  |  backend: torch (MLP over TF-IDF)
+Utterances: 30  |  speakers: Sara, James, Mei, Priya, Tom
+Decisions: 6  |  actions: 11 (11 with owner, 10 with deadline)  |  questions: 5  |  info: 8
+
+Decisions:
+  - [Sara] We will ship the new checkout flow on Tuesday and hold the homepage redesign until next sprint. (1.00)
+  - [Sara] We decided to move the database to Postgres 16 before the end of the month, so let's plan the dual-write. (1.00)
+  - [Sara] We agreed to freeze new features on Friday so the release candidate can be tested properly. (1.00)
+  - [Sara] We chose Stripe over the in-house billing system for the first version. (1.00)
+  - [James] The team chose GitHub Actions for CI after the Jenkins server went down twice in a week. (1.00)
+  - [Sara] Anything else? No? Then we are done, and the notes will be shared after the meeting. (1.00)
+
+Action items:
+  - Sara | 2026-12-10 | Not yet, the client review is on Thursday. (0.61)
+  - Sara | 2026-12-11 | Sara, can you send the updated contract to the client by Friday morning? (1.00)
+  - Mei | 2026-12-14 | I will rewrite the onboarding emails before our next meeting on Monday. (1.00)
+  - James | 2026-12-09 | Please review the pull request for the payment fix today so we can deploy tonight. (1.00)
+  - Tom | 2026-12-10 | Can someone check why the nightly backup failed and report back tomorrow? (1.00)
+  - Priya | 2026-12-11 | I will run the load test on Friday and post the results in the team channel. (1.00)
+  - James | 2026-12-09 | James will book the venue for the workshop and confirm the numbers by Wednesday. (1.00)
+  - Mei | 2026-12-10 | Mei will draft the release notes and share them in the channel by Thursday. (1.00)
+  - James | 2026-12-10 | I will set up the staging environment for the new service by tomorrow afternoon. (1.00)
+  - Mei | no deadline | Can you add the missing translations for the settings page before the release? (1.00)
+  - Tom | 2026-12-14 | I will check the analytics for the new landing page and share the numbers next week. (1.00)
+
+Open questions:
+  - [James] How long will the migration take if we move the whole database in one go? (1.00)
+  - [Priya] About six hours of downtime if we do it in one go, or zero downtime if we run the dual-write for two weeks. (1.00)
+  - [Tom] Do we know whether the client has approved the new designs yet? (1.00)
+  - [Tom] What happens if the payment provider goes down during the launch? (1.00)
+  - [Priya] Is there a reason we cannot ship the mobile fix this week? (1.00)
+
+Summary:
+  - [Sara] We will ship the new checkout flow on Tuesday and hold the homepage redesign until next sprint.
+  - [Sara] We decided to move the database to Postgres 16 before the end of the month, so let's plan the dual-write.
+  - [Sara] We agreed to freeze new features on Friday so the release candidate can be tested properly.
+  - [Priya] I will run the load test on Friday and post the results in the team channel.
+  - [James] The team chose GitHub Actions for CI after the Jenkins server went down twice in a week.

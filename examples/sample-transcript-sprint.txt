@@ -1,0 +1,30 @@
+Sara: Morning everyone. Sprint planning for the checkout work, and we have 90 minutes.
+James: The checkout page loaded in 1.2 seconds on average last week, down from 2.4 seconds in October.
+Sara: Good progress. We had 340 new signups yesterday, which is the highest single day this quarter.
+Mei: The new pricing page went live on Monday and conversions are up 8 percent so far.
+Sara: We will ship the new checkout flow on Tuesday and hold the homepage redesign until next sprint.
+James: How long will the migration take if we move the whole database in one go?
+Priya: About six hours of downtime if we do it in one go, or zero downtime if we run the dual-write for two weeks.
+Sara: We decided to move the database to Postgres 16 before the end of the month, so let's plan the dual-write.
+Tom: Do we know whether the client has approved the new designs yet?
+Sara: Not yet, the client review is on Thursday.
+James: Sara, can you send the updated contract to the client by Friday morning?
+Mei: I will rewrite the onboarding emails before our next meeting on Monday.
+James: Please review the pull request for the payment fix today so we can deploy tonight.
+Sara: We agreed to freeze new features on Friday so the release candidate can be tested properly.
+Tom: Can someone check why the nightly backup failed and report back tomorrow?
+Priya: I will run the load test on Friday and post the results in the team channel.
+James: James will book the venue for the workshop and confirm the numbers by Wednesday.
+Mei: Mei will draft the release notes and share them in the channel by Thursday.
+Sara: Our uptime for November was 99.95 percent, with one 22 minute outage on the 14th.
+Tom: What happens if the payment provider goes down during the launch?
+Priya: We processed 12,000 orders last week, which is 15 percent more than the week before.
+Sara: The support queue is back to normal now, with 12 open tickets and none older than two days.
+James: I will set up the staging environment for the new service by tomorrow afternoon.
+Mei: Can you add the missing translations for the settings page before the release?
+Tom: I will check the analytics for the new landing page and share the numbers next week.
+Sara: We chose Stripe over the in-house billing system for the first version.
+Priya: Is there a reason we cannot ship the mobile fix this week?
+Sara: The mobile fix needs the app store review, so it ships next week at the earliest.
+James: The team chose GitHub Actions for CI after the Jenkins server went down twice in a week.
+Sara: Anything else? No? Then we are done, and the notes will be shared after the meeting.

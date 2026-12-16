@@ -1,0 +1,28 @@
+Emma: Welcome to the kickoff for the new mobile app. We have 1,400 paying customers and 9,200 on the free tier.
+Lucas: The mobile app has a 4.7 star rating with 1,800 reviews on the app store, so the bar is high.
+Emma: We will measure success by weekly active teams, not by total signups.
+Lucas: How do we measure whether the new onboarding actually works?
+Emma: Weekly active teams plus the trial conversion rate, which is 22 percent against an 18 percent target.
+Mia: Can the mobile app work offline or does it need a connection at all times?
+Lucas: Offline mode is planned for version 2.3, so the first release needs a connection.
+Emma: We decided that the onboarding flow will ask for the company size on step two, not step one.
+Noah: I will draft the job description for the support role and send it to HR tomorrow.
+Mia: Mia will run the user interviews every fortnight with five customers each time.
+Emma: Who owns the decision on the pricing change, product or sales?
+Lucas: Product owns the pricing change, and sales gets a veto only if a top 10 customer objects.
+Noah: Please test the new signup flow on iOS and Android and log any issues you find.
+Emma: We chose the 9am slot for the all-hands because the Sydney team can still join.
+Lucas: Lucas will talk to legal about the data clause and report back by next Tuesday.
+Mia: What feedback did the pilot users give about the new dashboard?
+Emma: The feedback survey got 214 responses, with the search feature the most requested.
+Noah: Noah will prepare the demo script for the customer call on Thursday morning.
+Emma: The design system now has 42 components and the docs cover all of them.
+Lucas: Is the data in the demo environment real customer data or fake?
+Emma: The demo data is fake and it will be reset every Sunday night.
+Mia: Could you book a room for the planning session next week and send the invite?
+Noah: I will book the room and send the invite by Friday.
+Emma: We agreed to retire the legacy reporting tool at the end of the quarter.
+Lucas: What is the deadline for the grant application this year?
+Emma: The grant application closes on 30 January, so we have seven weeks.
+Mia: Please archive the completed tickets and close the sprint board by end of day.
+Emma: That is the kickoff done. The notes and the action items will be shared in the channel today.
