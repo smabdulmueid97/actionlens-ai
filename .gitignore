@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.joblib
+*.pt
+node_modules/
+.next/
+out/
+.env
+*.log
+.DS_Store
